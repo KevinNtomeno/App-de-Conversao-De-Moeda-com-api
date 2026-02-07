@@ -1,0 +1,72 @@
+# Links da API Open-Meteo para capitais da África
+
+Angola (Luanda)
+https://api.open-meteo.com/v1/forecast?latitude=-8.8383&longitude=13.2344&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m
+
+Nigéria (Abuja)
+https://api.open-meteo.com/v1/forecast?latitude=9.0579&longitude=7.4951&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m
+
+Egito (Cairo)
+https://api.open-meteo.com/v1/forecast?latitude=30.0444&longitude=31.2357&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m
+
+Quênia (Nairóbi)
+https://api.open-meteo.com/v1/forecast?latitude=-1.2921&longitude=36.8219&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m
+
+África do Sul (Pretória)
+https://api.open-meteo.com/v1/forecast?latitude=-25.7461&longitude=28.1881&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m
+
+Etiópia (Adis Abeba)
+https://api.open-meteo.com/v1/forecast?latitude=9.03&longitude=38.74&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m
+
+Marrocos (Rabat)
+https://api.open-meteo.com/v1/forecast?latitude=34.0209&longitude=-6.8416&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m
+
+Moçambique (Maputo)
+https://api.open-meteo.com/v1/forecast?latitude=-25.9653&longitude=32.5892&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=======================================
+
+# Links da API AwesomeAPI para conversão de moedas
+
+USD → BRL (Dólar → Real)
+https://economia.awesomeapi.com.br/json/last/USD-BRL
+
+USD → AOA (Dólar → Kwanza)
+https://economia.awesomeapi.com.br/json/last/USD-AOA
+
+EUR → BRL (Euro → Real)
+https://economia.awesomeapi.com.br/json/last/EUR-BRL
+
+EUR → AOA (Euro → Kwanza)
+https://economia.awesomeapi.com.br/json/last/EUR-AOA
+
+USD → EUR (Dólar → Euro)
+https://economia.awesomeapi.com.br/json/last/USD-EUR
+
+GBP → USD (Libra → Dólar)
+https://economia.awesomeapi.com.br/json/last/GBP-USD
+
+CNY → USD (Yuan → Dólar)
+https://economia.awesomeapi.com.br/json/last/CNY-USD
+
+BRL → AOA (Real → Kwanza)
+https://economia.awesomeapi.com.br/json/last/BRL-AOA
+
+AOA → BRL (Kwanza → Real)
+https://economia.awesomeapi.com.br/json/last/AOA-BRL

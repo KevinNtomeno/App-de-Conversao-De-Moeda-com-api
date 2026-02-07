@@ -1,0 +1,47 @@
+{
+    "USDBRL": {
+        "code": "USD",
+        "codein": "BRL",
+        "name": "Dólar Americano/Real Brasileiro",
+        "high": "5.343",
+        "low": "5.20858",
+        "varBid": "-0.0546",
+        "pctChange": "-1.035958",
+        "bid": "5.2159",
+        "ask": "5.2189",
+        "timestamp": "1770415348",
+        "create_date": "2026-02-06 19:02:28"
+    }
+}
+
+{
+    "USDAOA": {
+        "code": "USD",
+        "codein": "AOA",
+        "name": "Dólar Americano/Kwanza Angolano",
+        "high": "912",
+        "low": "911",
+        "varBid": "0",
+        "pctChange": "0",
+        "bid": "912",
+        "ask": "922",
+        "timestamp": "1770330698",
+        "create_date": "2026-02-05 19:31:38"
+    }
+}
+
+{
+    "EURAOA": {
+        "code": "EUR",
+        "codein": "AOA",
+        "name": "Euro/Kwanza Angolano",
+        "high": "1078.02693",
+        "low": "1074.36950684",
+        "varBid": "3.657423",
+        "pctChange": "0.340425",
+        "bid": "1078.02693",
+        "ask": "1089.8474",
+        "timestamp": "1770409518",
+        "create_date": "2026-02-06 17:25:18"
+    }
+}

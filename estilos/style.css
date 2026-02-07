@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+header{
+    padding: 10px;
+    text-align: center;
+    background-color: rgba(8, 6, 105, 0.747);
+}
+header h1{
+    padding: 10px;
+    color: white;
+}
+
+header nav a{
+    text-decoration: none;
+    margin-left: 20px;
+    color: white;
+    font-weight: 300;
+    transition: 0.5s;
+}
+header nav{
+    padding: 20px;
+}
+
+header nav a:hover{
+    border-bottom: 2px solid white;
+    padding: 5px;
+    transform: translateY(-5px);
+    transition: 0.5s;
+    background-color: rgba(240, 255, 255, 0.062);
+}
+
+main{
+    width: 96dvw;
+    height: 80dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main .layoutConversão{
+    border: 1px solid rgba(8, 6, 105, 0.747);
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(118, 131, 206);
+    height: 300px;
+    width: 500px;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+}
+
+main .layoutConversão h2{
+    padding: 10px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.411);
+}
+main .layoutConversão .primeiroValor{
+    margin: 10px;
+}
+main .layoutConversão .primeiroValor input, select{
+    font-size: 1.4em;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid rgba(8, 6, 105, 0.747);
+}
+main .layoutConversão .segundoValor{
+    margin: 10px;
+}
+main .layoutConversão .segundoValor input, select{
+    font-size: 1.4em;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid rgba(8, 6, 105, 0.747);
+}
+
+main button{
+    font-size: 1.4em;
+    border-radius: 5px;
+    outline: none;
+    padding: 10px;
+    border: 1px solid rgba(8, 6, 105, 0.747);
+    color: white;
+    transition: 0.5s;
+    background-color: rgba(8, 6, 105, 0.747);
+}
+
+main button:hover{
+    background-color: white;
+    color: rgb(51, 67, 158);
+    transition: 0.5s;
+}
+
+main .contacoesMoedas{
+    
+    border: 1px solid rgba(8, 6, 105, 0.747);
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(118, 131, 206);
+    height: 300px;
+    width: 400px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: start;
+    display: none;
+    list-style-position: inside;
+}
+main .contacoesMoedas h2{
+    text-align: center;
+    align-self: center;
+}
+
+.cotacoes1{
+    list-style-type: none;
+    font-size: 1.4em;
+    color: white;
+}

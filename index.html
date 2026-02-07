@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Conversor de Moedas</h1>
+        <nav>
+            <a href="#" class="cotacoes" onclick="trocarOptCotacoes()" >Cotacões Das Moedas</a>
+            <a href="#" class="conversor" onclick="trocarOptConversor()">Conversor</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="layoutConversão">
+
+            <h2>Conversor</h2>
+
+            <div class="primeiroValor">
+                <input type="number" id="idinheiro" placeholder="Valor" required> 
+                
+                <select name="moeda1" id="imoeda1">
+                    <option value="USD">Dolar</option>
+                    <option value="AOA">Kwanza</option>
+                    <option value="EUR">Euro</option>
+                    <option value="BRL">Real </option>
+                    <option value="GBP">Libra</option>
+                    <option value="CNY">Yuan</option>
+                </select>  
+            </div>
+
+            <div class="segundoValor">
+                <input type="text" id="iresultado" placeholder="Resultado" >    
+
+                <select name="moeda2" id="imoeda2">
+                    <option value="AOA">Kwanza </option>
+                    <option value="USD">Dolar</option>
+                    <option value="EUR">Euro</option>
+                    <option value="BRL">Real</option>
+                    <option value="GBP">Libra</option>
+                    <option value="CNY">Yuan</option>
+                </select>
+
+            </div>
+
+            <p>
+                <button id="#bt" onclick="converterValor()">Converter</button>
+            </p>
+
+        </section>
+
+        <section class="contacoesMoedas">
+            <h2>Cotacões</h2>
+            <ul id="icotacoes" class="cotacoes1">
+                <li>Test</li>
+            </ul>
+
+            <button id="bt" onclick="converterValor()">Mostrar Cotacoes</button>
+
+        </section>
+
+
+    </main>
+</body>
+</html>
